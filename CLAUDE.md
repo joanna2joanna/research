@@ -12,7 +12,7 @@
 
 1. **先讨论选题** → 搜信号、提判断、确认角度，用户确认后再动手
 2. **按 observation-note skill 撰写** → 套用模板，必须含「缘起」
-3. **先确认，再部署** → 修改完先给用户确认，点头后再写入 `deploy-reports/`、更新 `index.html`、部署
+3. **先确认，再部署** → 修改完先给用户确认，点头后再写入 `docs/`、更新 `index.html`、git push（GitHub Pages 自动部署）
 
 ---
 
@@ -63,11 +63,11 @@
 
 ## 部署
 
-- `deploy-reports/` 持续积累，`index.html` 作入口
+- `docs/` 持续积累，`docs/index.html` 作入口
 - 首页格式：「张走走的行业观察笔记 · X 篇 · 不定期更新中」
 - 首页副行：乐园 · 演艺 · 公园 · 商业 · 养老 · 营地 · 度假 · 不定期更新中
 - 子页面浮动导航：右下角「← 首页」始终可见 + 「↑ 顶部」（滚动 400px 后显示）
-- CSS 表用 `table-layout:auto`，h2 浅蓝底+橙色左边框，insight 浅橙底+橙色左边框
+- 部署：push main → GitHub Pages 自动从 `docs/` 发布
 
 ---
 
