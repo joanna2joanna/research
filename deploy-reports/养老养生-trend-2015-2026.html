@@ -1,0 +1,852 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>中国养老养生行业观察 2015-2026</title>
+<style>
+  @page {
+    size: A4;
+    margin: 22mm 18mm 22mm 18mm;
+  }
+  * { margin:0; padding:0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, "PingFang SC", "Helvetica Neue", sans-serif;
+    font-size: 14pt;
+    line-height: 1.75;
+    color: #1c2833;
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 0 24px;
+    text-wrap: pretty;
+  }
+
+  .cover {
+    page-break-after: always;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 0 24px 0;
+    text-align: center;
+  }
+  .cover h1 {
+    font-size: 32pt;
+    font-weight: 800;
+    letter-spacing: 4px;
+    margin-bottom: 8px;
+    line-height: 1.4;
+    word-break: keep-all;
+  }
+  .cover h1 .blue { color: #0d47a1; }
+  .cover h1 .orange { color: #e65100; }
+  .cover .sub {
+    font-size: 12pt;
+    font-weight: 600;
+    color: #455a64;
+    margin-bottom: 20px;
+  }
+  .cover .meta {
+    font-size: 12pt;
+    color: #607d8b;
+    padding-top: 12px;
+    width: 85%;
+    max-width: 580px;
+  }
+  .cover .decl {
+    margin-top: 8px;
+    font-size: 12pt;
+    font-weight: 600;
+    color: #0d47a1;
+  }
+
+  .data-note {
+    font-size: 12pt;
+    color: #546e7a;
+    padding-top: 10px;
+    width: 85%;
+    max-width: 580px;
+    margin-top: 4px;
+    line-height: 1.6;
+  }
+  .data-src {
+    font-size: 12pt;
+    color: #546e7a;
+    padding-top: 10px;
+    width: 85%;
+    max-width: 580px;
+    margin-top: 4px;
+    line-height: 1.6;
+  }
+  .data-note b { color: #455a64; }
+
+  h2 {
+    font-size: 20pt;
+    font-weight: 700;
+    color: #0d47a1;
+    background: #f0f6ff;
+    border-left: 4px solid #e65100;
+    padding: 12px 18px;
+    border-radius: 0 8px 8px 0;
+    margin: 48px 0 20px 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    word-break: keep-all;
+  }
+  h2 .num {
+    background: #e65100;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16pt;
+    flex-shrink: 0;
+  }
+  h3 {
+    font-size: 16pt;
+    font-weight: 700;
+    color: #0d47a1;
+    margin: 16px 0 8px 0;
+    padding-left: 12px;
+    border-left: 3px solid #e65100;
+    word-break: keep-all;
+  }
+
+  p { margin-bottom: 8px; text-align: justify; }
+
+  .hl-box {
+    background: #FFF8F0;
+    border-left: 4px solid #e65100;
+    padding: 12px 16px;
+    margin: 12px 0;
+    border-radius: 0 6px 6px 0;
+  }
+  .hl-box.orange {
+    background: #FFF3E0 !important;
+    border-left-color: #e65100 !important;
+  }
+  .hl-box strong { color: #0d47a1; }
+  .hl-box.orange strong { color: #e65100; }
+
+  table {
+    table-layout: fixed;
+    width: 100%;
+    border-collapse: collapse;
+    margin: 10px 0 14px 0;
+    font-size: 14pt;
+  }
+  th:first-child, td:first-child {
+    width: 22%;
+    min-width: 120px;
+    word-break: keep-all;
+  }
+  thead th {
+    background: #0d47a1;
+    color: #fff;
+    padding: 8px 12px;
+    text-align: left;
+    font-weight: 600;
+  }
+  td {
+    padding: 7px 12px;
+    border-bottom: 1px solid #e0e0e0;
+  }
+  tbody tr:nth-child(even) { background: #f5f9ff; }
+
+  .grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin: 12px 0;
+  }
+  .card {
+    background: #fafafa;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 14px;
+    overflow-wrap: break-word;
+  }
+  .card-title {
+    font-size: 16pt;
+    font-weight: 700;
+    color: #0d47a1;
+    margin-bottom: 6px;
+  }
+  .card p { font-size: 14pt; margin: 0; color: #444; }
+
+  .tags { display: flex; gap: 6px; flex-wrap: wrap; margin: 8px 0; }
+  .tag {
+    background: #f0f6ff;
+    color: #0d47a1;
+    padding: 3px 10px;
+    border-radius: 4px;
+    font-size: 12pt;
+  }
+  .tag.orange { background: #FFF3E0; color: #e65100; }
+
+  .insight {
+    background: #FFF8F0;
+    color: #1c2833;
+    border-left: 4px solid #e65100;
+    padding: 16px 20px;
+    border-radius: 0 8px 8px 0;
+    margin: 40px 0 20px 0;
+  }
+  .insight h3 { color: #1c2833; border: none; padding: 0; margin-bottom: 10px; font-size: 16pt; font-weight: 700; }
+  .insight p { color: #1c2833; font-size: 14.5pt; }
+  .insight ul { padding-left: 18px; margin: 6px 0; }
+  .insight li { font-size: 14pt; color: #1c2833; margin: 4px 0; }
+
+  .big-num {
+    font-size: 32pt;
+    font-weight: 800;
+    color: #e65100;
+  }
+  .big-num small {
+    font-size: 14pt;
+    color: #455a64;
+    font-weight: 500;
+  }
+
+  .two-col { display: flex; gap: 20px; margin: 10px 0; }
+  .two-col > div { flex: 1; }
+
+  .timeline { position: relative; margin: 14px 0; padding-left: 24px; }
+  .timeline::before {
+    content: '';
+    position: absolute;
+    left: 6px;
+    top: 0; bottom: 0;
+    width: 2px;
+    background: #0d47a1;
+  }
+  .tl-item {
+    position: relative;
+    margin-bottom: 12px;
+  }
+  .tl-item::before {
+    content: '';
+    position: absolute;
+    left: -22px;
+    top: 4px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #e65100;
+  }
+  .tl-year {
+    font-weight: 700;
+    color: #0d47a1;
+    font-size: 14pt;
+  }
+  .tl-text {
+    font-size: 14pt;
+    color: #455a64;
+  }
+  .footer {
+    text-align: center;
+    padding: 40px 24px 48px;
+    color: #6d6d72;
+    font-size: 12px;
+    line-height: 1.8;
+  }
+</style>
+</head>
+<body>
+
+<!-- ══════ COVER ══════ -->
+<div class="cover">
+  <h1><span class="blue">养老十年，房子建够了吗？</span><br><span class="orange">中国养老产业十年脉络</span></h1>
+  <div class="sub">政策演变 · 市场需求 · 产品供给 · 投资格局 · 2015–2026</div>
+  
+  <div class="meta">
+    数据来源：中国政府网 / 民政部 / 国家卫健委 / 国家发改委 / 中研普华 / 中商产业研究院 / 中国老龄协会 / 银发经济蓝皮书 / 养老保险行业公开数据，数据截至 2026 年。
+  </div>
+</div>
+
+<!-- ══════ 缘起 ══════ -->
+<div class="hl-box orange" style="background:#FFF3E0; border-left:4px solid #e65100;">
+<p><strong>缘起：</strong>中国养老产业在过去十年经历了三次政策转向、两次机构改革、一轮资本狂热和一轮泡沫出清。当我们试图理解"这个行业到底走到哪了"时，发现公开资料中缺少一份能同时串联政策脉络和市场演变的完整梳理。我们试着做了这件事——不是为了给出标准答案，而是提供一个可供讨论的参照框架。</p>
+</div>
+
+<!-- ══════ SECTION 1 ══════ -->
+<h2><span class="num">1</span> 政府部门：从分治到统合的三次机构变迁</h2>
+
+<div class="hl-box">
+  <strong>核心判断：</strong>养老管理权在民政部与卫健委之间两次摆动，最终确立"民政部管服务、卫健委管健康"的双轨格局，老龄委回归民政部标志着养老从"医疗附属"回归"民生主业"。
+</div>
+
+<h3>1.1 三阶段演变</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>阶段</th>
+      <th>时间</th>
+      <th>主管机构</th>
+      <th>核心特征</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>民政部主导期</b></td>
+      <td>2018之前</td>
+      <td>民政部 → 全国老龄办</td>
+      <td>老龄委办公室设在民政部，养老服务作为社会福利的一部分</td>
+    </tr>
+    <tr>
+      <td><b>卫健委统管期</b></td>
+      <td>2018–2023</td>
+      <td>国家卫健委 → 老龄健康司</td>
+      <td>2018年机构改革，老龄委划归卫健委，新设老龄健康司，职能聚焦医养结合和健康老龄化</td>
+    </tr>
+    <tr>
+      <td><b>回归民政部</b></td>
+      <td>2023至今</td>
+      <td>民政部 → 全国老龄办<br>卫健委 → 老龄健康司</td>
+      <td>老龄工作职责重新划归民政部，形成"民政部牵头服务体系建设 + 卫健委负责健康老龄化"的双轨格局</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>1.2 关键节点</h3>
+
+<div class="timeline">
+  <div class="tl-item">
+    <div class="tl-year">2018年3月</div>
+    <div class="tl-text">国务院机构改革：全国老龄工作委员会办公室从民政部划归国家卫健委，卫健委增设<b>老龄健康司</b>。原本"民政管养老"的格局被打破，养老服务进入"医疗化"轨道。</div>
+  </div>
+  <div class="tl-item">
+    <div class="tl-year">2023年3月</div>
+    <div class="tl-text">新一轮机构改革：老龄工作职责<b>重新划归民政部</b>。中国老龄协会改由民政部代管。此次调整的核心逻辑是——应对老龄化不仅是医疗问题，更是社会服务和产业问题。</div>
+  </div>
+  <div class="tl-item">
+    <div class="tl-year">2024年12月</div>
+    <div class="tl-text">《中共中央 国务院关于深化养老服务改革发展的意见》发布，<b>首次以党中央、国务院名义</b>对养老服务体系作出体系化设计，标志着养老服务进入中央顶层推动的新阶段。</div>
+  </div>
+</div>
+
+<div class="hl-box orange" style="background:#FFF3E0; border-left:4px solid #e65100;">
+  <strong>深层含义：</strong>从"老龄办在民政部→迁卫健委→回民政部"的往返，折射出国家对养老问题认知的深化——养老服务不仅是健康保障，更是涉及土地、住建、金融、文旅、消费等多部门的综合产业。2024年文件首次提出"养老服务网络"概念，意味着养老基础设施正在上升为与教育、医疗并列的基本公共服务。
+</div>
+
+<!-- ══════ SECTION 2 ══════ -->
+<h2><span class="num">2</span> 政策体系：十年间从单点突破到系统重构</h2>
+
+<div class="hl-box">
+  <strong>核心判断：</strong>养老政策十年走完"打基础→建体系→高质量发展"三段跳，2024年首次完成中央层面体系化设计，标志着中国养老服务从"补缺式救济"转向"制度性保障"。
+</div>
+
+<h3>2.1 政策时间线（2015–2026）</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>年份</th>
+      <th>关键政策</th>
+      <th>阶段意义</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>2015</b></td>
+      <td>《关于推进医疗卫生与养老服务相结合的指导意见》</td>
+      <td>医养结合首次在国家层面提出，打开养老服务与医疗资源融合通道</td>
+    </tr>
+    <tr>
+      <td><b>2016</b></td>
+      <td>长期护理保险制度试点启动（15城）<br>《关于全面放开养老服务市场提升养老服务质量的若干意见》</td>
+      <td>"社保第六险"诞生；养老服务向社会资本全面开放</td>
+    </tr>
+    <tr>
+      <td><b>2017</b></td>
+      <td>《"十三五"国家老龄事业发展和养老体系建设规划》</td>
+      <td>首个覆盖事业+产业的五年规划，确立9073格局</td>
+    </tr>
+    <tr>
+      <td><b>2019</b></td>
+      <td>《关于推进养老服务发展的意见》（国办5号文）<br>养老护理员国家职业技能标准</td>
+      <td>突破土地、融资、税费等瓶颈；养老护理走向职业化</td>
+    </tr>
+    <tr>
+      <td><b>2020</b></td>
+      <td>长护险试点扩至49城<br>《关于建立健全养老服务综合监管制度的意见》</td>
+      <td>制度覆盖加速；监管体系成型</td>
+    </tr>
+    <tr>
+      <td><b>2021</b></td>
+      <td>《"十四五"国家老龄事业发展和养老服务体系规划》</td>
+      <td>提出银发经济概念，养老服务网络纳入五年规划</td>
+    </tr>
+    <tr>
+      <td><b>2022</b></td>
+      <td>个人养老金制度正式推出<br>《"十四五"健康老龄化规划》</td>
+      <td>三支柱养老金体系成型；健康老龄化有专项规划</td>
+    </tr>
+    <tr>
+      <td><b>2023</b></td>
+      <td>《关于推进基本养老服务体系建设的意见》<br>首次发布《国家基本养老服务清单》</td>
+      <td>用"列清单"方式明确16项基本服务，养老服务从模糊承诺走向具体权利</td>
+    </tr>
+    <tr>
+      <td><b>2024</b></td>
+      <td>《关于深化养老服务改革发展的意见》（中发〔2024〕）<br>银发经济专项政策密集出台</td>
+      <td>首次中央名义体系化设计；到2029年基本建成养老服务网络</td>
+    </tr>
+    <tr>
+      <td><b>2025</b></td>
+      <td>养老服务改革细化（5方面59项147条措施）<br>长护险全国建制推进<br>养老服务师纳入新职业</td>
+      <td>改革落地年；长护险覆盖近3亿人，基金支出超千亿</td>
+    </tr>
+    <tr>
+      <td><b>2026</b></td>
+      <td>渐进式延迟退休正式实施<br>养老金连续第22年上调<br>"十五五"养老规划编制</td>
+      <td>延迟退休落地；普惠养老与银发经济双轨加速</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>2.2 养老模式格局的演变</h3>
+
+<div class="grid">
+  <div class="card">
+    <div class="card-title">9073 传统模式</div>
+    <p><b>上海 2007 年首提</b>：90% 居家养老、7% 社区养老、3% 机构养老。以家庭为核心，社区为辅助，机构为补充。</p>
+  </div>
+  <div class="card">
+    <div class="card-title">9064 北京优化版</div>
+    <p><b>2020 年提出</b>：90% 居家、6% 社区、4% 机构——强调的是扩大社区和机构服务的承接能力，让中度失能老人能找到中间选择。</p>
+  </div>
+  <div class="card">
+    <div class="card-title">9901 新格局</div>
+    <p><b>2025 年趋势</b>：99% 的老人在居家和社区中解决、1% 进入机构——随着家庭养老床位（49.5万张）和上门服务普及，居家养老的服务承载力大幅提升。</p>
+  </div>
+  <div class="card">
+    <div class="card-title">15分钟养老服务圈</div>
+    <p><b>"十五五"目标</b>：构建城乡三级养老服务网络，"床边有照护、身边有驿站、周边有服务"，让老人在15分钟生活圈内解决大部分养老需求。</p>
+  </div>
+</div>
+
+<h3>2.3 长护险：从15城试点到全国建制</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>阶段</th>
+      <th>时间</th>
+      <th>覆盖范围</th>
+      <th>关键数据</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td>首批试点</td><td>2016</td><td>15个城市</td><td>探索制度框架和支付标准</td></tr>
+    <tr><td>扩面试点</td><td>2020</td><td>49个城市</td><td>制度框架基本确立</td></tr>
+    <tr><td>全面建制</td><td>2025</td><td>覆盖近3亿人</td><td>累计330+万人享待遇，基金支出超千亿元</td></tr>
+  </tbody>
+</table>
+
+<div class="hl-box">
+  <strong>政策信号：</strong>2025年9月，《国家长期护理保险支付管理办法》发布，统一全国支付范围与服务标准。中办、国办印发《关于加快建立长期护理保险制度的意见》，标志着长护险从"试点"进入"全面建制"阶段。2026年覆盖范围持续扩大，多地推进地方立法。这被视为继养老、医疗、失业、工伤、生育之后的<b>"社保第六险"</b>正式成型。
+</div>
+
+<!-- ══════ SECTION 3 ══════ -->
+<h2><span class="num">3</span> 市场需求：从生存型到品质型的全面升级</h2>
+
+<div class="hl-box">
+  <strong>核心判断：</strong>银发经济规模从 2020 年的约 5 万亿增长至 2024 年的 7 万亿（约占 GDP 6%），预计 2035 年达 30 万亿。老龄化不是负担，而是正在形成中的全球最大单一消费市场。
+</div>
+
+<h3>3.1 人口基本面</h3>
+
+<div class="two-col">
+  <div>
+    <table>
+      <thead><tr><th>指标</th><th>数据</th></tr></thead>
+      <tbody>
+        <tr><td>当前 60+ 人口</td><td><b>超 3 亿</b></td></tr>
+        <tr><td>预计 2035 年</td><td><b>突破 4 亿</b>（重度老龄化）</td></tr>
+        <tr><td>2030 年占比</td><td><b>超 25%</b>（每 4 人中有 1 位老人）</td></tr>
+        <tr><td>增速特征</td><td>人类历史上规模最大、速度最快的老龄化进程</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div>
+    <table>
+      <thead><tr><th>指标</th><th>数据</th></tr></thead>
+      <tbody>
+        <tr><td>银发经济规模 (2024)</td><td><b>约 7 万亿元</b></td></tr>
+        <tr><td>GDP 占比</td><td><b>约 6%</b></td></tr>
+        <tr><td>预测 2035 年</td><td><b>30 万亿元</b>（GDP 约 10%）</td></tr>
+        <tr><td>养老机构市场 (2024)</td><td><b>约 2,226 亿元</b></td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<h3>3.2 需求特征的代际变化</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>维度</th>
+      <th>传统老年人（30/40后）</th>
+      <th>新一代老年人（50/60后）</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>消费观念</b></td>
+      <td>节俭为主，怕给子女添负担</td>
+      <td>愿意为品质买单，追求自我实现</td>
+    </tr>
+    <tr>
+      <td><b>养老期待</b></td>
+      <td>"有人管就行" — 基本照护</td>
+      <td>"生活质量不能降" — 享老而非养老</td>
+    </tr>
+    <tr>
+      <td><b>健康需求</b></td>
+      <td>治病为主，被动应对</td>
+      <td>健康管理、慢病干预、主动预防</td>
+    </tr>
+    <tr>
+      <td><b>精神需求</b></td>
+      <td>含饴弄孙，安度晚年</td>
+      <td>旅居、社交、学习、再创造价值</td>
+    </tr>
+    <tr>
+      <td><b>支付能力</b></td>
+      <td>依赖养老保险和子女</td>
+      <td>有房产、有积蓄、有理财，支付意愿强</td>
+    </tr>
+    <tr>
+      <td><b>代表诉求</b></td>
+      <td>社区助餐、日间照料</td>
+      <td>CCRC社区、康养旅居、智慧养老</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>3.3 区域需求分布</h3>
+
+<div class="grid">
+  <div class="card">
+    <div class="card-title">🌴 海南 — 候鸟养老旗舰</div>
+    <p>冬季长居型养老最集中的目的地。以三亚、海口、陵水为核心，吸引全国高净值退休人群。气候驱动型需求，已形成完备的旅居养老产业链。</p>
+  </div>
+  <div class="card">
+    <div class="card-title">⛰️ 云南/贵州 — 避暑康养双核</div>
+    <p>云南以大理、丽江、西双版纳为代表，主打"气候+民族风情"；贵州以六盘水（中国凉都）、贵阳为代表，"医康养"融合服务快速崛起。2026年贵州目标新增旅居人口100万。</p>
+  </div>
+  <div class="card">
+    <div class="card-title">🌿 广西 — 旅居养老示范区</div>
+    <p>每年赴桂旅居半个月以上老年人约<b>400万人次</b>，巴马长寿乡品牌效应明显，已形成"养老+旅居+行业"的新业态模式。</p>
+  </div>
+  <div class="card">
+    <div class="card-title">🏔️ 成渝/汉中 — 新兴康养走廊</div>
+    <p>成都大邑、都江堰、汉中等地，依托中医药资源和川西生态，发力"森林康养+温泉康养+中医药康养"组合模式。2026年汉中举办专场康养产业推介会。</p>
+  </div>
+</div>
+
+<div class="tags">
+  <span class="tag orange">候鸟养老</span>
+  <span class="tag orange">避暑康养</span>
+  <span class="tag orange">旅居养老</span>
+  <span class="tag">森林康养</span>
+  <span class="tag">温泉康养</span>
+  <span class="tag">中医药康养</span>
+  <span class="tag">避寒旅居</span>
+  <span class="tag">银发文旅</span>
+</div>
+
+<h3>3.4 本地化需求格局</h3>
+
+<div class="hl-box orange" style="background:#FFF3E0; border-left:4px solid #e65100;">
+  <strong>趋势判断：</strong>除了跨区域旅居，城市本地化养老需求正加速分层——<b>一线城市</b>聚焦高端CCRC和智慧养老社区；<b>二三线城市</b>发力普惠型养老+社区嵌入式服务；<b>县域和农村</b>2025年已有59个试点地区获得2.96亿元财政资金，探索互助养老、邻里互助点等本土化模式。广州已形成3400亿银发经济产业规模，浙江省级银发经济产业园实现产值近28亿元。
+</div>
+
+<!-- ══════ SECTION 4 ══════ -->
+<h2><span class="num">4</span> 产品供给：从单一照料到全场景生态的进化</h2>
+
+<div class="hl-box">
+  <strong>核心判断：</strong>养老产品正从"床位经济"转向"场景经济"——居家、社区、机构、旅居四层场景被打通，医养结合从概念落地为生态，智慧养老从概念走向规模化。
+</div>
+
+<h3>4.1 四大供给体系对比</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>供给体系</th>
+      <th>2015–2018（起步期）</th>
+      <th>2019–2023（加速期）</th>
+      <th>2024–2026（升维期）</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>居家养老</b></td>
+      <td>家庭内部自行解决，缺乏外部支撑</td>
+      <td>家庭养老床位试点，上门服务起步</td>
+      <td>家庭床位49.5万张，服务超2600万人次，智能化终端入户</td>
+    </tr>
+    <tr>
+      <td><b>社区养老</b></td>
+      <td>日间照料中心形式单一，空置率高</td>
+      <td>嵌入式养老、助餐服务、社区医护</td>
+      <td>"15分钟服务圈"标准化，社区+机构+居家打通</td>
+    </tr>
+    <tr>
+      <td><b>机构养老</b></td>
+      <td>以公办福利院为主，床位紧缺</td>
+      <td>保险系+地产系集中入场，郊区大型CCRC</td>
+      <td>城市中心CCRC、分层产品线、医养融合深化</td>
+    </tr>
+    <tr>
+      <td><b>旅居养老</b></td>
+      <td>概念萌芽，少数民间自发</td>
+      <td>候鸟式养老规模扩大，但配套不足</td>
+      <td>品牌化运营，"享老"理念主流化，康养目的地基建完善</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>4.2 CCRC 养老社区的产品迭代</h3>
+
+<p>CCRC（持续照料退休社区）是机构养老的旗舰产品，十年间完成了从"郊区大盘"到"城市群落"的蜕变：</p>
+
+<div class="grid">
+  <div class="card">
+    <div class="card-title">🏡 从郊区到城市核心</div>
+    <p>泰康2022年推出"府"系产品线（上海锦绣府），首次将CCRC建在城市中心区，开业3年入住率达95%。</p>
+  </div>
+  <div class="card">
+    <div class="card-title">👴 从活力型到全周期</div>
+    <p>目标客户从活力型长者扩展至高龄自理型和护理型，北京燕园平均入住年龄达82岁，配套护理公寓满足刚需。</p>
+  </div>
+  <div class="card">
+    <div class="card-title">🏥 医养结合的深化</div>
+    <p>从三甲绿通到自建康复医院，国寿嘉园构建"五位一体"服务体系；丽山国际实现"紧急救护在床边、基础诊疗在身边、三甲在周边"。</p>
+  </div>
+  <div class="card">
+    <div class="card-title">🤖 智慧科技赋能</div>
+    <p>成都京东方锦城拾光整合30+项智慧物联设备，实现健康数据互联互通、营养可视化、跌倒自动报警、远程监护。</p>
+  </div>
+</div>
+
+<h3>4.3 智慧养老：从概念到规模化</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>领域</th>
+      <th>代表性产品/服务</th>
+      <th>规模</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td>智能硬件</td><td>智能护理床、外骨骼机器人、毫米波雷达跌倒监测、智能助浴设备</td><td>累计遴选<b>308项</b>产品</td></tr>
+    <tr><td>服务平台</td><td>AI健康管理、数字孪生社区运营、远程医疗</td><td>累计遴选<b>235项</b>服务</td></tr>
+    <tr><td>机器人</td><td>智能陪伴机器人、护理机器人</td><td>首批<b>32个</b>试点项目（2025-2027）</td></tr>
+    <tr><td>安全系统</td><td>智能安全用电系统、紧急呼叫、无感定位</td><td>已纳入养老机构标准配置</td></tr>
+  </tbody>
+</table>
+
+<h3>4.4 保险+养老：最成熟的商业模式</h3>
+
+<div class="grid">
+  <div class="card">
+    <div class="card-title">🏢 泰康保险</div>
+    <p><b>模式</b>：保险产品+养老社区入住权捆绑。"园"系（郊区）+ "府"系（城市中心）。北京燕园入住超3000人，全国布局超30城。</p>
+  </div>
+  <div class="card">
+    <div class="card-title">🏦 中国人寿</div>
+    <p><b>国寿嘉园</b>品牌：天津乐境（自建中西医结合医院+三甲绿通）、北京乐境（下沉庭院+游泳中心）。以险资长周期匹配养老重资产。</p>
+  </div>
+  <div class="card">
+    <div class="card-title">🏛️ 中国太保</div>
+    <p><b>太保家园</b>："颐养、乐养、康养"三条产品线，覆盖活力、介助、护理全周期，依托太保2亿客户导流。</p>
+  </div>
+  <div class="card">
+    <div class="card-title">🏘️ 地产系代表</div>
+    <p><b>万科</b>（随园、怡园）、<b>保利</b>（和熹会）、<b>远洋</b>（椿萱茂）、<b>绿城</b>（乌镇雅园）——地产业从开发转型运营，探索"地产+服务"模式。</p>
+  </div>
+</div>
+
+<!-- ══════ SECTION 5 ══════ -->
+<h2><span class="num">5</span> 投资格局：四大赛道的分化与融合</h2>
+
+<div class="hl-box">
+  <strong>核心判断：</strong>养老投资正从"圈地盖房"的重资产模式，转向"科技+服务+生态"的轻重并举。"十五五"期间，四大赛道将重新定义行业格局。
+</div>
+
+<h3>5.1 四大赛道格局</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>赛道</th>
+      <th>市场定位</th>
+      <th>增长逻辑</th>
+      <th>代表玩家</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>居家社区养老+智能化</b></td>
+      <td>最大基盘（90%+老人）</td>
+      <td>从人力密集型向数据驱动型转型，15分钟服务圈基建</td>
+      <td>平安、京东健康、福寿康</td>
+    </tr>
+    <tr>
+      <td><b>医养结合</b></td>
+      <td>高价值核心赛道</td>
+      <td>从简单叠加到"预防-治疗-康复-照护"全链条，溢价能力提升</td>
+      <td>泰康、国寿、华润、公立医院体系</td>
+    </tr>
+    <tr>
+      <td><b>智慧养老</b></td>
+      <td>效率提升引擎</td>
+      <td>AI、IoT、机器人降低人力依赖，场景化解决方案替代单一产品</td>
+      <td>百度、小米、京东方、科大讯飞</td>
+    </tr>
+    <tr>
+      <td><b>普惠养老</b></td>
+      <td>增量下沉市场</td>
+      <td>公建民营、轻重分离，覆盖3-4线城市及县域</td>
+      <td>九如城、光大养老、地方国企</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>5.2 投资热点的地理迁移</h3>
+
+<div class="grid">
+  <div class="card">
+    <div class="card-title">🌊 沿海康养带</div>
+    <p>海南→广西→广东→福建→浙江→山东，候鸟养老+滨海康养，政策驱动与市场需求双轮。广州单城银发经济已超3400亿元。</p>
+  </div>
+  <div class="card">
+    <div class="card-title">⛰️ 西南生态康养带</div>
+    <p>云南→贵州→四川，避暑+森林+温泉+中医药，2025-2026年多省出台专项旅居康养政策。贵州目标2026年新增旅居人口100万。</p>
+  </div>
+  <div class="card">
+    <div class="card-title">🏙️ 城市核心区升级</div>
+    <p>北上广深的城市中心CCRC、嵌入式养老、存量物业改造，满足"不离家"的高品质养老需求。泰康正在加速一线城市"府"系布局。</p>
+  </div>
+  <div class="card">
+    <div class="card-title">🏡 县域养老基建</div>
+    <p>59个试点县获2.96亿元财政支持，"十五五"将是县域养老服务网络的密集建设期，PPP模式引入社会资本。</p>
+  </div>
+</div>
+
+<h3>5.3 商业模式转型方向</h3>
+
+<div class="hl-box orange" style="background:#FFF3E0; border-left:4px solid #e65100;">
+  <strong>投资风向标：</strong>养老行业正经历从"重资产卖床位"到"轻资产卖服务"的转型。<br>
+  <b>五大转型路径：</b><br>
+  ① 品牌管理输出（轻资产运营）→ ② 会员制+增值服务包 → ③ 分时度假/旅居权益置换 → ④ 数据中台+持续价值分成 → ⑤ PPP模式改造存量资产。<br>
+  头部企业通过并购构建"策划-设计-施工-运维"全链条生态，平台型企业估值显著高于单一服务企业。
+</div>
+
+<!-- ══════ SECTION 6 ══════ -->
+<h2><span class="num">6</span> 趋势展望：2026–2030 五个确定性方向</h2>
+<h3>6.1 五维趋势判断</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>方向</th>
+      <th>确定性</th>
+      <th>关键信号</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>政策加速</b></td>
+      <td>⭐⭐⭐⭐⭐</td>
+      <td>2029年养老服务网络基本建成；长护险全面建制；延迟退休已启动；"十五五"养老规划将释放更大政策红利</td>
+    </tr>
+    <tr>
+      <td><b>代际更替</b></td>
+      <td>⭐⭐⭐⭐⭐</td>
+      <td>60后全面进入退休，支付意愿和能力远超上一代，推动"享老"消费升级</td>
+    </tr>
+    <tr>
+      <td><b>科技渗透</b></td>
+      <td>⭐⭐⭐⭐</td>
+      <td>AI+IoT+机器人将养老从"人力密集型"转为"技术密集型"，2027年首批机器人试点将出成果</td>
+    </tr>
+    <tr>
+      <td><b>模式分化</b></td>
+      <td>⭐⭐⭐⭐</td>
+      <td>高端品牌化+普惠标准化双向发展，轻资产模式渗透率大幅提升</td>
+    </tr>
+    <tr>
+      <td><b>区域协同</b></td>
+      <td>⭐⭐⭐⭐</td>
+      <td>高铁网络+"候鸟式"流动加速，城市群养老协同体兴起，大湾区标准互认先行</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>6.2 到 2030 年的关键预测</h3>
+
+<div class="two-col">
+  <div>
+    <div class="big-num">4亿<span style="display:block;font-size:15pt;font-weight:400;color:#546e7a;margin-top:4px">60岁以上人口（2035）</span></div>
+  </div>
+  <div>
+    <div class="big-num">30万亿<span style="display:block;font-size:15pt;font-weight:400;color:#546e7a;margin-top:4px">银发经济规模（2035）</span></div>
+  </div>
+</div>
+
+<!-- ══════ INSIGHT ══════ -->
+<div class="insight">
+  <h3>💡 业务启示：养老养生项目的五个切入点</h3>
+  <ul>
+    <li><b>康养旅居目的地策划</b>：瞄准西南（云贵川）、华南（广西海南）生态资源富集区，开发"避暑+避寒+中医药"组合型康养旅居产品。贵州2026年新增旅居人口100万的目标说明市场正在快速扩容。</li>
+    <li><b>城市嵌入式养老综合体</b>：一线城市中心区存量物业改造为小型CCRC或社区养老综合体，满足城市中产"不离家"的养老需求。上海锦绣府3年95%入住率验证了城市中心区模式的可行性。</li>
+    <li><b>"文旅+康养"融合产品</b>：在传统文旅项目中叠加康养模块（森林康养、温泉康养、禅修康养），面向50-65岁活力初老群体，打造"短期旅居+长期健康管理"模式。</li>
+    <li><b>智慧养老解决方案集成</b>：关注308项智慧养老产品和235项服务推广目录中的可集成方案，特别是跌倒监测、健康数据互通、远程监护等在文旅/康养项目中的应用机会。</li>
+    <li><b>政策窗口期卡位</b>：2024年养老服务改革意见提出到2029年基本建成养老服务网络，"十五五"期间（2026-2030）将是政策红利集中释放期。长护险全国建制、适老化改造补贴（已近10亿元）、农村养老试点等均有落地机会。</li>
+  </ul>
+</div>
+
+<!-- ── Footer ── -->
+  <div class="footer">
+    张走走的行业观察笔记 · 个人观点、动态观察、持续思考<br>
+    <br>
+    <span id="busuanzi_container_site_pv">访问 <span id="busuanzi_value_site_pv"></span> 次</span> ·
+    <span id="busuanzi_container_site_uv">访客 <span id="busuanzi_value_site_uv"></span> 人</span>
+  </div>
+<!-- ── 浮动导航：首页始终可见，顶部按钮滚动超过400px后出现 ── -->
+<div style="position:fixed;right:24px;bottom:28px;z-index:999;display:flex;flex-direction:column;gap:12px;align-items:flex-end;">
+  <a href="#" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;" id="btn-top" style="display:inline-flex;align-items:center;gap:6px;padding:14px 24px;min-width:48px;min-height:48px;background:#e65100;color:#fff;border-radius:24px;font-size:16px;text-decoration:none;box-shadow:0 2px 12px rgba(0,0,0,.18);white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .2s;">↑ 顶部</a>
+  <a href="index.html" style="display:inline-flex;align-items:center;gap:6px;padding:14px 24px;min-width:48px;min-height:48px;background:#0d47a1;color:#fff;border-radius:24px;font-size:16px;text-decoration:none;box-shadow:0 2px 12px rgba(0,0,0,.18);white-space:nowrap;">← 首页</a>
+</div>
+<script>
+(function(){
+  var btn=document.getElementById('btn-top');
+  window.addEventListener('scroll',function(){
+    var show=window.scrollY>400;
+    btn.style.opacity=show?'1':'0';
+    btn.style.pointerEvents=show?'auto':'none';
+  });
+  var mq=window.matchMedia('print');
+  mq.addListener(function(e){ btn.style.display=e.matches?'none':''; });
+})();
+</script>
+
+<script async src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+
+<script>
+// localStorage UV 去重：同一浏览器只算 1 个访客
+(function(){
+  var KEY = 'bz_dedup_uv';
+  try { localStorage.getItem(KEY) || localStorage.setItem(KEY, Date.now().toString(36)); } catch(e) {}
+})();
+</script>
+</body>
+</html>
